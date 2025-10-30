@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Details</title>
+    <!-- Añade esta línea para la fuente premium -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Deposit Pending </h1>
+        <form>
+            <div class="form-group">
+                <label for="image-upload">Payment Image Upload </label>
+                <div class="upload-box">
+                    <input type="file" id="image-upload" name="image-upload" accept="image/*">
+                    <span>&#8679;</span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="utr-number">Enter UTR Number</label>
+                <input type="text" id="utr-number" name="utr-number" maxlength="12" placeholder="Número UTR de 12 dígitos">
+            </div>
+            <div class="form-group">
+                <label for="deposit-amount">Enter Deposit Amount </label>
+                <input type="text" id="deposit-amount" name="deposit-amount" maxlength="5" placeholder="Importe de 5 dígitos">
+            </div>
+            <button type="submit">SENDING </button>
+        </form>
+    </div>
+</body>
+</html>
